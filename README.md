@@ -3,6 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=C0A080&center=true&vCenter=true&width=1100&height=130&lines=BDO+BOT+2026;AUTO+GRIND+%7C+AUTO+GATHER+%7C+LOOT;FARM+SILVER+AFK" alt="BDO Bot 2026" />
 
 <br/>
+<img width="4000" height="2000" alt="bot" src="https://github.com/user-attachments/assets/3dd4eecb-72fb-4fe5-a62c-ec08f1267b7f" />
 
 <img src="https://img.shields.io/badge/Status-WORKING-C0A080?style=for-the-badge&labelColor=1A1A1A" />
 <img src="https://img.shields.io/badge/Version-v2.0--2026-1A1A1A?style=for-the-badge&labelColor=C0A080" />
